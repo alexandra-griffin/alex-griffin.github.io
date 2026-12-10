@@ -1,1 +1,1 @@
-Sitemap: https://lter.github.io/quarto-website-template/sitemap.xml
+Sitemap: https://alexandra-griffin.github.io/alex-griffin.github.io/sitemap.xml
